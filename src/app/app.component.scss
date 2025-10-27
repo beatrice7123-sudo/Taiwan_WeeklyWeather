@@ -1,0 +1,31 @@
+.block0{
+  width:200px;
+  height:1000px;
+  background-color: rgb(68, 149, 255);
+  border-radius: 15px;
+  position: absolute;
+  z-index: 2;
+  display: flex;
+  flex-direction:column;
+  align-items: center;
+  justify-content: center;
+}
+
+button{
+  width: 75px;
+  height:30px;
+  margin:30px;
+  background-color: #f9f9f9b6;
+  border: none;
+  border-radius: 5px;
+  z-index: 99;
+  transition:all 0.65s ease;
+}
+button:hover {
+  background-color: rgba(255,255,255,0.6);
+  transform: scale(1.2);
+}
+button:active {
+  background-color: rgba(0, 150, 255, 0.8);
+  transform: scale(0.98);
+}

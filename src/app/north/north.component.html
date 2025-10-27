@@ -1,0 +1,37 @@
+<div style="display: flex;flex-direction: column;">
+
+  <div style="display: flex; flex-direction: row;
+              /* background-color: black;
+              background-attachment:fixed ; */
+              position: relative;z-index: 1;">
+    <div class="block1" [class.open]="card1">
+      @for(ctBtn of cityBtn; track $index){
+        @if(ctBtn.show){
+          <button (click)="openCity(ctBtn.name)"
+                  style="margin: 30px 75px;">{{ctBtn.name}}</button>
+        }
+      }
+    </div>
+    <div class="block2" [class.open]="card2">
+      @for(itBtn of weatherBtn; track $index){
+        <button (click)="openItem(itBtn.item);"
+                style="width: 150px;margin:15px 50px">{{itBtn.item}}</button>
+      }
+    </div>
+    <div class="block3" [class.open]="card3">
+      <ul>
+        @for(time of itemTimeBtn;track $index){
+          <div style="width: 650px;height: 61px;">
+            <li style="margin-left:100px; margin-right:30px;">{{formatTime(time.startTime)}}
+                ~{{formatTime(time.endTime)}} &emsp;=>&emsp; {{time.value}}</li>
+          </div>
+        }
+      </ul>
+    </div>
+  </div>
+
+  <div class="block4" [class.open]="card4">
+    <canvas id="chart"></canvas>
+  </div>
+
+</div>

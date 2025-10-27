@@ -1,0 +1,29 @@
+<div style="display: flex;flex-direction: column;
+            align-items: center;justify-content: center;
+            background-image: url('https://www.toptal.com/designers/subtlepatterns/uploads/spikes.png');
+            min-height:100%;background-position: top left;
+            background-repeat: repeat;background-attachment: fixed;
+            ">
+  <div style="width:1400px;height:2200px;
+              display: flex;flex-direction:column;
+              align-items: center;justify-content: center;
+              background-color: rgba(255, 255, 255, 0.756);
+              border-radius: 50px;margin: 50px;">
+    <h1 style="text-align: center;margin-top: 75px;margin-bottom: 75px;">臺灣各地區<br>未來1週天氣預報</h1>
+    <div style="width:1275px;height:2000px;display: flex; flex-direction: row;">
+      <div class="block0">
+        <button (click)="goTo('north')">北部地區</button>
+        <button (click)="goTo('central')">中部地區</button>
+        <button (click)="goTo('south')">南部地區</button>
+        <button (click)="goTo('east')">東部地區</button>
+        <button (click)="goTo('outlying')">離島地區</button>
+      </div>
+      <div>
+        <router-outlet></router-outlet>
+      </div>
+    </div>
+  </div>
+
+</div>
+
+
